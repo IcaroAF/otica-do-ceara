@@ -5,6 +5,7 @@ Site da Ótica do Ceará (https://oticadoceara.com.br). O dono é o Ícaro; ele 
 ## Publicação
 - Tudo o que vai ao ar está em `site/`. A Cloudflare (Worker `otica-do-ceara`, Workers Builds) publica sozinha a cada push na `main`, usando `wrangler.jsonc`.
 - Cada mudança = um commit com mensagem em português dizendo o que mudou e por quê.
+- Autor dos commits: `git config user.name "Icaro"` e `git config user.email "49756241+IcaroAF@users.noreply.github.com"` (e-mail do GitHub do Ícaro, para os commits aparecerem no perfil IcaroAF). Configure isso logo depois de clonar.
 - Antes de enviar, teste localmente (`cd site && python3 -m http.server`) no tamanho de celular, e depois do push confira o site no ar.
 - `site/versao.txt` diz qual commit está publicado; atualize-o em cada mudança para conferir a publicação (só ASCII, sem acentos: o .txt é servido sem charset).
 
