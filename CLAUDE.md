@@ -6,7 +6,7 @@ Site da Ótica do Ceará (https://oticadoceara.com.br). O dono é o Ícaro; ele 
 - Tudo o que vai ao ar está em `site/`. A Cloudflare (Worker `otica-do-ceara`, Workers Builds) publica sozinha a cada push na `main`, usando `wrangler.jsonc`.
 - Cada mudança = um commit com mensagem em português dizendo o que mudou e por quê.
 - Antes de enviar, teste localmente (`cd site && python3 -m http.server`) no tamanho de celular, e depois do push confira o site no ar.
-- `site/versao.txt` diz qual commit está publicado; atualize-o em cada mudança para conferir a publicação.
+- `site/versao.txt` diz qual commit está publicado; atualize-o em cada mudança para conferir a publicação (só ASCII, sem acentos: o .txt é servido sem charset).
 
 ## Regras do site
 - Público C, D e E, quase todo no celular: textos curtos, botões grandes, páginas leves.

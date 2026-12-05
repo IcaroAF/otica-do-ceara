@@ -1,3 +1,3 @@
-Site da Ótica do Ceará
-Publicado a partir do GitHub (IcaroAF/otica-do-ceara)
-Atualização: instruções do repositório e marcador de versão (4/dez/2026)
+Otica do Ceara - site oficial
+Publicado automaticamente a partir do GitHub: IcaroAF/otica-do-ceara
+Versao: 2026-12-04 - publicacao automatica ligada
