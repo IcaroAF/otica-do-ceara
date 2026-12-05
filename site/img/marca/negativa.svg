@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" width="1120" height="380">
+  <defs>
+    <mask id="pupilCutoutN">
+      <rect width="1120" height="380" fill="white"/>
+      <circle cx="222" cy="174" r="11" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- Geometric Eye Icon (Negative: Orange + White on Transparent Background) -->
+  <g transform="translate(20, 15)">
+    <path d="M 35 190 C 98 98, 218 76, 286 112 C 240 96, 146 112, 74 190 C 134 266, 240 278, 286 244 C 236 294, 102 280, 35 190 Z" fill="#F26B1D"/>
+    <path d="M 375 190 C 312 282, 192 304, 124 268 C 170 284, 264 268, 336 190 C 276 114, 170 102, 124 136 C 174 86, 308 100, 375 190 Z" fill="#FFFFFF"/>
+    <path d="M 140 190 A 65 65 0 0 1 270 190" fill="none" stroke="#FFFFFF" stroke-width="21"/>
+    <path d="M 270 190 A 65 65 0 0 1 140 190" fill="none" stroke="#F26B1D" stroke-width="21"/>
+    <circle cx="205" cy="190" r="30" fill="#FFFFFF" mask="url(#pupilCutoutN)"/>
+  </g>
+
+  <!-- Negative Typography Block -->
+  <g font-family="'Montserrat', 'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif">
+    <text x="435" y="152" font-size="82" font-weight="800" fill="#F26B1D" letter-spacing="1">ÓTICA DO</text>
+    <text x="432" y="266" font-size="122" font-weight="800" fill="#FFFFFF" letter-spacing="1">CEARÁ</text>
+    <text x="438" y="316" font-size="25.5" font-weight="700" fill="#FFFFFF" letter-spacing="1.6">TRADIÇÃO E ESTILO DESDE 1986</text>
+  </g>
+</svg>

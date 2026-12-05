@@ -1,0 +1,11 @@
+// Configuração da Cloudflare (Worker com arquivos estáticos).
+// A Cloudflare lê este arquivo a cada push no GitHub e publica a pasta ./site.
+// O "name" precisa ser igual ao nome do Worker no painel da Cloudflare.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "otica-do-ceara",
+  "compatibility_date": "2026-12-04",
+  "assets": {
+    "directory": "./site"
+  }
+}

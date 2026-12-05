@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oticadoceara.com.br/sitemap.xml
